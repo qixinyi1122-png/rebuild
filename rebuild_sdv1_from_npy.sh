@@ -25,7 +25,7 @@ OUT_DIFF="/root/autodl-tmp/Reconstruct/imagenet/${VIS_MODE}/diffrecon/${SPLIT}/i
 
 mkdir -p "$OUT_D1" "$OUT_DIFF"
 
-python /root/Diff_sup/2_Reconstruct/rebuild_images_from_npy.py \
+python rebuild_images_from_npy.py \
   --images_dir "$IMG_DIR" \
   --dire_npy_root "$D1_NPY_ROOT" \
   --diff_npy_root "$DIFF_NPY_ROOT" \
